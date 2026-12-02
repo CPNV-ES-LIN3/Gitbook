@@ -17,7 +17,7 @@ Les techniciens seront capables de:
 
 ## Code de départ
 
-{% embed url="https://github.com/CPNV-ES-LIN3/Docker-Project-Spec" %}
+{% embed url="https://github.com/CPNV-ES-LIN3/Docker-Project-Specs" %}
 
 {% hint style="info" %}
 Réaliser un fork de ce dépôt<br>
