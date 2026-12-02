@@ -1,8 +1,16 @@
 # NTP
 
-## Objectif du sprint
+## Objectif du projet
 
-Mise en place de NTP.
+Mise en place du protocole NTP au sein d'un environnement mixte (WIN + LIN) avec un mécanisme de FailOver.
+
+Les techniciens seront capables de:
+
+* déployer leur configuration sur un environnement de staging
+* prouver le bon fonctionnement du protocole en s'aidant de:
+  * Commandes analysant le flux réseau entre les nœuds ntp.
+  * Logs pour suivre les différents événements gérés par les services ntp.
+  * Agir sur leur configuration ainsi que sur la sécurité pour remettre en service de temps.
 
 #### Infrastructure d'intégration
 
