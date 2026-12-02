@@ -5,7 +5,7 @@
 Les techniciens seront capables de:
 
 * Réaliser un schéma d'infrastructure en analysant le code fourni ci-dessus.
-* D'analyser le trafic réseau à l'entrée de leur infrastructure Docker, ainsi qu'entre les conteneurs.
+* Analyser le trafic réseau à l'entrée de leur infrastructure Docker, ainsi qu'entre les conteneurs.
 * Faire évoluer la solution, par exemple en intégrant un nouveau micro-service.
 * Déployer la solution sur un environnement de "staging", respectant les bonnes pratiques de déploiement d'un Docker Engine.
 
