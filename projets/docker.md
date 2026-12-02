@@ -9,6 +9,11 @@ Les techniciens seront capables de:
 * Faire évoluer la solution, par exemple en intégrant un nouveau micro-service.
 * Déployer la solution sur un environnement de "staging", respectant les bonnes pratiques de déploiement d'un Docker Engine.
 
+## Configuration des outils de développement
+
+* [ ] [Installer le Docker Engine](https://docs.docker.com/engine/install/)
+* [ ] [Installer Git](https://docs.github.com/en/get-started/git-basics/set-up-git)
+
 ## Code de départ
 
 {% embed url="https://github.com/CPNV-ES-LIN3/Docker-Project-Spec" %}
