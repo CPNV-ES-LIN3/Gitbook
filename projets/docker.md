@@ -13,6 +13,7 @@ Les techniciens seront capables de:
 
 * [ ] [Installer le Docker Engine](https://docs.docker.com/engine/install/)
 * [ ] [Installer Git](https://docs.github.com/en/get-started/git-basics/set-up-git)
+* [ ] [Installer jq (command-line JSON processor)](https://jqlang.org/)
 
 ## Code de départ
 
